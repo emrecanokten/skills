@@ -1,11 +1,11 @@
-# Agent Skills
+# Skills
 
-A public collection of [Agent Skills](https://agentskills.io/specification) for Claude and any other agent that reads a `SKILL.md` file. Skills are grouped by category. Each skill is a directory the agent can load on its own.
+A public collection of skills for Claude and any other agent that reads a `SKILL.md` file. The format follows the [skills specification](https://agentskills.io/specification). Skills are grouped by category. Each skill is a directory the agent can load on its own.
 
 ## Folder structure
 
 ```
-agent-skills/
+skills/
 ├── LICENSE
 ├── README.md
 └── skills/

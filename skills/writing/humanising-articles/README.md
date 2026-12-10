@@ -33,7 +33,7 @@ Explanations the agent already knows were dropped. What stayed is the part a gen
 
 ### 3. Frontmatter so the agent can find the skill
 
-`SKILL.md` starts with YAML frontmatter, which the [Agent Skills specification](https://agentskills.io/specification) requires:
+`SKILL.md` starts with YAML frontmatter, which the [skills specification](https://agentskills.io/specification) requires:
 
 | Field | Role here |
 | --- | --- |
